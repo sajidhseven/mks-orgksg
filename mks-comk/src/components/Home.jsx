@@ -132,8 +132,8 @@ const Home = () => {
 
 
 
-  const duplicatedLogos = [...logos, ...logos];
-  const duplicated = [...supportedLogos, ...supportedLogos];
+  // const duplicatedLogos = [...logos, ...logos];
+  // const duplicated = [...supportedLogos, ...supportedLogos];
 
   return (
     <>
@@ -341,4 +341,5 @@ const Home = () => {
 };
 
 export default Home;
+
 
